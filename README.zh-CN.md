@@ -57,7 +57,7 @@
 
 ## 下载
 
-1. 从[最新发布](https://github.com/silverdugongenhance/promptreel/releases/latest/download/PromptReel-desktop-win-x64.exe)下载 **PromptReel-desktop-win-x64.exe**。
+1. 从[最新发布](https://github.com/silverdugongenhance/promptreel/releases/latest/download/PromptReel-v0.1.4-win64.zip)下载 **PromptReel-desktop-win-x64.exe**。
 2. 直接运行安装程序。无需解压，也不需要管理员权限：安装程序只放入一个文件（默认 `%LOCALAPPDATA%\Programs\PromptReel`），并在开始菜单创建快捷方式。想装到别的位置，点 **Change** 选择文件夹即可。
 3. 从开始菜单打开 PromptReel。首次启动需要联网下载视频模型，之后可以离线使用。
 
