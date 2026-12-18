@@ -9,7 +9,7 @@
 
 [English](README.md) · **中文**
 
-[![下载](https://img.shields.io/badge/下载-Windows%20.exe-0066CC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/silverdugongenhance/promptreel/releases/latest/download/PromptReel-desktop-win-x64.exe)
+[![下载](https://img.shields.io/badge/下载-Windows%20.exe-0066CC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/silverdugongenhance/promptreel/releases/latest/download/PromptReel-v0.1.4-win64.zip)
 [![网站](https://img.shields.io/badge/网站-打开-111113?style=for-the-badge)](https://promptreel.xo.je/)
 
 ![免费](https://img.shields.io/badge/价格-免费-brightgreen)
