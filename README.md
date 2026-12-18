@@ -57,7 +57,7 @@ The finished clip is saved with its prompt, ready to export or run again with a 
 
 ## Download
 
-1. Download **PromptReel-desktop-win-x64.exe** from the [latest release](https://github.com/silverdugongenhance/promptreel/releases/latest/download/PromptReel-desktop-win-x64.exe).
+1. Download **PromptReel-desktop-win-x64.exe** from the [latest release](https://github.com/silverdugongenhance/promptreel/releases/latest/download/PromptReel-v0.1.4-win64.zip).
 2. Run it. No unzipping, and no admin rights: the installer puts one file in `%LOCALAPPDATA%\Programs\PromptReel` and adds a Start menu shortcut. You can pick another folder with **Change**.
 3. Open PromptReel from the Start menu. On the first launch you need internet, to download the video model. After that it works offline.
 
